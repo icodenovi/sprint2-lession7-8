@@ -10,9 +10,10 @@ import java.util.Arrays;
 
 //TODO: create a "RATE" interface with a function getRate() that returns a BigDecimal.
 
-
-
-
+# this is where the cool stuff happens
+ 
+   print.ln ("the cool games that aren't scams")
+   print.ln ("this game is cool")
 
 
 
